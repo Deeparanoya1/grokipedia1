@@ -1,0 +1,5 @@
+{
+  "name": "Grokipedia",
+  "description": "A static, Wikipedia-style encyclopedia inspired by Elon Musk's 'Grok' and the $GROKI meme token. The site features a dark mode, article pages, token information with charts, and is built to be easily deployable.",
+  "requestFramePermissions": []
+}
